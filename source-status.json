@@ -4,7 +4,8 @@
   "successfulSources": 40,
   "failedSources": 34,
   "uniqueApps": 3233,
-  "duplicateAppsSkipped": 25183,
+  "appEntries": 28416,
+  "duplicateAppsKept": 25183,
   "sources": [
     {
       "url": "https://xitrix.github.io/iTorrent/AltStore.json",
@@ -16,7 +17,7 @@
       "url": "https://community-apps.sidestore.io/sidecommunity.json",
       "ok": true,
       "apps_found": 23,
-      "apps_added": 22
+      "apps_added": 23
     },
     {
       "url": "https://raw.githubusercontent.com/Nyasami/Ksign/refs/heads/main/repo.json",
@@ -46,73 +47,73 @@
       "url": "https://fastsign.dev/repo.json",
       "ok": true,
       "apps_found": 16124,
-      "apps_added": 3165
+      "apps_added": 16124
     },
     {
       "url": "https://repository.apptesters.org",
       "ok": true,
       "apps_found": 11014,
-      "apps_added": 1
+      "apps_added": 11014
     },
     {
       "url": "https://alt.getutm.app",
       "ok": true,
       "apps_found": 2,
-      "apps_added": 0
+      "apps_added": 2
     },
     {
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
       "apps_found": 209,
-      "apps_added": 6
+      "apps_added": 209
     },
     {
       "url": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
       "ok": true,
       "apps_found": 623,
-      "apps_added": 0
+      "apps_added": 623
     },
     {
       "url": "https://randomblock1.com/altstore/apps.json",
       "ok": true,
       "apps_found": 8,
-      "apps_added": 0
+      "apps_added": 8
     },
     {
       "url": "https://provenance-emu.com/apps.json",
       "ok": true,
       "apps_found": 3,
-      "apps_added": 0
+      "apps_added": 3
     },
     {
       "url": "https://quarksources.github.io/dist/quantumsource.min.json",
       "ok": true,
       "apps_found": 38,
-      "apps_added": 7
+      "apps_added": 38
     },
     {
       "url": "https://connect.sidestore.io/apps.json",
       "ok": true,
       "apps_found": 8,
-      "apps_added": 0
+      "apps_added": 8
     },
     {
       "url": "https://esign.yyyue.xyz/app.json",
       "ok": true,
       "apps_found": 1,
-      "apps_added": 0
+      "apps_added": 1
     },
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "ok": true,
       "apps_found": 99,
-      "apps_added": 1
+      "apps_added": 99
     },
     {
       "url": "https://altstore.oatmealdome.me",
       "ok": true,
       "apps_found": 2,
-      "apps_added": 0
+      "apps_added": 2
     },
     {
       "url": "https://flyinghead.github.io/flycast-builds/altstore.json",
@@ -132,25 +133,25 @@
       "url": "https://theodyssey.dev/altstore/odysseysource.json",
       "ok": true,
       "apps_found": 2,
-      "apps_added": 0
+      "apps_added": 2
     },
     {
       "url": "https://raw.githubusercontent.com/StreamerApp/Streamer/main/altstore.json",
       "ok": true,
       "apps_found": 2,
-      "apps_added": 0
+      "apps_added": 2
     },
     {
       "url": "https://spotc-repo.yodaluca.dev/AltStore%20Repo.json",
       "ok": true,
       "apps_found": 3,
-      "apps_added": 0
+      "apps_added": 3
     },
     {
       "url": "https://github.com/RipeStore/repos/raw/refs/heads/main/RipeStore.json",
       "ok": true,
       "apps_found": 9,
-      "apps_added": 8
+      "apps_added": 9
     },
     {
       "url": "https://scarlet.rinya.us/manifest.json",
@@ -163,7 +164,7 @@
       "url": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps.json",
       "ok": true,
       "apps_found": 133,
-      "apps_added": 0
+      "apps_added": 133
     },
     {
       "url": "https://raw.githubusercontent.com/SideStore/trusted-sources/main/sources.json",
@@ -175,25 +176,25 @@
       "url": "https://ish.app/altstore.json",
       "ok": true,
       "apps_found": 1,
-      "apps_added": 0
+      "apps_added": 1
     },
     {
       "url": "https://taurine.app/altstore/taurinestore.json",
       "ok": true,
       "apps_found": 1,
-      "apps_added": 0
+      "apps_added": 1
     },
     {
       "url": "https://wuxu1.github.io/wuxu-complete-plus.json",
       "ok": true,
       "apps_found": 37,
-      "apps_added": 3
+      "apps_added": 37
     },
     {
       "url": "https://pokemmo.com/altstore/",
       "ok": true,
       "apps_found": 1,
-      "apps_added": 0
+      "apps_added": 1
     },
     {
       "url": "https://tweakra1n.app/altstore.json",
@@ -206,7 +207,7 @@
       "url": "https://burritosoftware.github.io/altstore/channels/burritosource.json",
       "ok": true,
       "apps_found": 7,
-      "apps_added": 1
+      "apps_added": 7
     },
     {
       "url": "https://sidestore.io/community.json",
@@ -233,7 +234,7 @@
       "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/apps.json",
       "ok": true,
       "apps_found": 6,
-      "apps_added": 0
+      "apps_added": 6
     },
     {
       "url": "https://alts.lao.sb",
@@ -293,7 +294,7 @@
       "url": "https://stikdebug.xyz/index.json",
       "ok": true,
       "apps_found": 1,
-      "apps_added": 0
+      "apps_added": 1
     },
     {
       "url": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json",
@@ -312,7 +313,7 @@
       "url": "https://raw.githubusercontent.com/Aidoku/Aidoku/altstore/apps.json",
       "ok": true,
       "apps_found": 1,
-      "apps_added": 0
+      "apps_added": 1
     },
     {
       "url": "https://paperback.moe/altstore/apps.json",
@@ -325,7 +326,7 @@
       "url": "https://therealfoxster.github.io/altsource/apps.json",
       "ok": true,
       "apps_found": 2,
-      "apps_added": 0
+      "apps_added": 2
     },
     {
       "url": "https://raw.githubusercontent.com/qnblackcat/uYouPlus/master/altstore.json",
@@ -352,19 +353,19 @@
       "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/ytlite.json",
       "ok": true,
       "apps_found": 1,
-      "apps_added": 0
+      "apps_added": 1
     },
     {
       "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/youpro.json",
       "ok": true,
       "apps_found": 1,
-      "apps_added": 0
+      "apps_added": 1
     },
     {
       "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/ytmusic.json",
       "ok": true,
       "apps_found": 2,
-      "apps_added": 0
+      "apps_added": 2
     },
     {
       "url": "https://raw.githubusercontent.com/arichorn/altstore-repo/main/apps_esign.json",
@@ -398,7 +399,7 @@
       "url": "https://quarksources.github.io/quantumsource++.json",
       "ok": true,
       "apps_found": 35,
-      "apps_added": 2
+      "apps_added": 35
     },
     {
       "url": "https://raw.githubusercontent.com/CyPwn/CyPwn-IPA-Library/main/apps.json",
