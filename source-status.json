@@ -4,7 +4,7 @@
   "successfulSources": 40,
   "failedSources": 34,
   "uniqueApps": 3233,
-  "duplicateAppsSkipped": 25173,
+  "duplicateAppsSkipped": 25183,
   "sources": [
     {
       "url": "https://xitrix.github.io/iTorrent/AltStore.json",
@@ -45,13 +45,13 @@
     {
       "url": "https://fastsign.dev/repo.json",
       "ok": true,
-      "apps_found": 16115,
+      "apps_found": 16124,
       "apps_added": 3165
     },
     {
       "url": "https://repository.apptesters.org",
       "ok": true,
-      "apps_found": 11012,
+      "apps_found": 11014,
       "apps_added": 1
     },
     {
@@ -63,7 +63,7 @@
     {
       "url": "https://ipa.cypwn.xyz/cypwn.json",
       "ok": true,
-      "apps_found": 210,
+      "apps_found": 209,
       "apps_added": 6
     },
     {

@@ -1,8 +1,8 @@
 {
-  "name": "JustARandom-Repo Ultimate",
+  "name": "Ultimate iOS Repo",
   "identifier": "com.therealblackout.justarandomrepo.ultimate",
-  "subtitle": "A combined app source",
-  "description": "Apps are merged from the sources listed in sources.txt.",
+  "subtitle": "Combined app catalog for Ksign and Feather",
+  "description": "Merged app listings. Download link and signing availability are not verified.",
   "apps": [
     {
       "appPermissions": {
@@ -2216,6 +2216,62 @@
       "type": 1
     },
     {
+      "name": "Darkroom",
+      "bundleIdentifier": "co.bergen.Darkroom",
+      "developerName": "@blatants",
+      "version": "7.8",
+      "versionDate": "2026-12-21",
+      "size": 200701586,
+      "minOSVersion": "18.4",
+      "localizedDescription": "@blatants | Darkroom: Photo & Video Editor\n\n• Bundle ID: co.bergen.Darkroom\n• Updated to: 7.8\n• Minimum iOS: 18.4\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nTrollstore only\nIt may work with a cert no guarantee\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://fastsign.dev/tg-icon/blatants/14340.png",
+      "downloadURL": "https://fastsign.dev/d/9esg0fvt/blatants/14340-Darkroom_Photo_&_Video_Editor_v7_8_Subscription_Unlocked_blatant.ipa",
+      "versions": [
+        {
+          "version": "7.8",
+          "date": "2026-12-21",
+          "localizedDescription": "@blatants | Darkroom: Photo & Video Editor • Bundle ID: co.bergen.Darkroom • Updated to: 7.8 • Minimum iOS: 18.4 • Patched • Modifier: Subscription…",
+          "downloadURL": "https://fastsign.dev/d/9esg0fvt/blatants/14340-Darkroom_Photo_&_Video_Editor_v7_8_Subscription_Unlocked_blatant.ipa",
+          "size": 200701586,
+          "minOSVersion": "18.4"
+        }
+      ],
+      "subtitle": "Subscription unlocked. Trollstore only",
+      "tintColor": "000000",
+      "icon": "https://fastsign.dev/tg-icon/blatants/14340.png",
+      "bundleID": "co.bergen.Darkroom",
+      "fullDate": "20261221152723",
+      "type": 1
+    },
+    {
+      "name": "BitChord (1.7.0) Not Patched - Karthik",
+      "bundleIdentifier": "com.music.bitchord",
+      "developerName": "TubeVault",
+      "version": "1.7.0",
+      "versionDate": "2026-12-21",
+      "size": 54487180,
+      "minOSVersion": "17.0",
+      "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
+      "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.7.0.ipa",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "date": "2026-12-21",
+          "localizedDescription": "A modern YouTube music client with clean aesthetics inspired from Apple Music",
+          "downloadURL": "https://repo.ballermc.com/tubevault/BitChord-v1.7.0.ipa",
+          "size": 54487180,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "A modern YouTube music client with clean aesthetics inspired from Apple Music",
+      "tintColor": "000000",
+      "icon": "https://repo.ballermc.com/tubevault/BitChord-Icon.png",
+      "bundleID": "com.music.bitchord",
+      "fullDate": "20261221123137",
+      "type": 1
+    },
+    {
       "name": "Ketoapp",
       "bundleIdentifier": "com.lappir.keto",
       "developerName": "AppTesters IPA Repo",
@@ -2268,34 +2324,6 @@
       "tintColor": "000000",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iaftt.flightplusfree.png",
       "bundleID": "com.iaftt.flightplusfree",
-      "fullDate": "20261221091628",
-      "type": 1
-    },
-    {
-      "name": "BitChord",
-      "bundleIdentifier": "com.music.bitchord",
-      "developerName": "@ipavault",
-      "version": "1.7.0",
-      "versionDate": "2026-12-21",
-      "size": 56915752,
-      "minOSVersion": "17.0",
-      "localizedDescription": "@ipavault | 🎧 BitChord 1.7.0\n\nBitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music. Supports Word-Synced Lyrics.\nStarts on the first note, with lyrics that light up as they're sung, Lossless and Dolby Atmos where available, and music that keeps playing with no signal.\n✅ Patched\n✅ Liquid Glass\nMore Info\n\nBuild by @ipavault\n\n🎧 BitChord by Karthik (forked from maanya145)\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/2031.png",
-      "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2031-BitChord%201.7.0.ipa",
-      "versions": [
-        {
-          "version": "1.7.0",
-          "date": "2026-12-21",
-          "localizedDescription": "@ipavault | 🎧 BitChord 1.7.0 BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music. Supports Word-Synced Lyrics…",
-          "downloadURL": "https://fastsign.dev/d/9esg0fvt/ipavault/2031-BitChord%201.7.0.ipa",
-          "size": 56915752,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "@ipavault | 🎧 BitChord 1.7.0 BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music. Supports Word-Synced Lyrics…",
-      "tintColor": "000000",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/2031.png",
-      "bundleID": "com.music.bitchord",
       "fullDate": "20261221091628",
       "type": 1
     },
@@ -2437,6 +2465,230 @@
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.kingsoft.office.g.wpsoffice.png",
       "bundleID": "com.kingsoft.office.g.wpsoffice",
       "fullDate": "20261221030148",
+      "type": 1
+    },
+    {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "version": "0.4.9",
+      "versionDate": "2026-12-21",
+      "size": 20554617,
+      "minOSVersion": "17.0",
+      "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.9/mydouyin-ios-0.4.9-unsigned.ipa",
+      "versions": [
+        {
+          "version": "0.4.9",
+          "date": "2026-12-21",
+          "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.9/mydouyin-ios-0.4.9-unsigned.ipa",
+          "size": 20554617,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "bundleID": "dev.margbug.mydouyin.ios",
+      "fullDate": "20261221144627",
+      "type": 1
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "version": "2.5.1",
+      "versionDate": "2026-12-21",
+      "size": 31561544,
+      "minOSVersion": "15.0",
+      "localizedDescription": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。\n\n其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+      "versions": [
+        {
+          "version": "2.5.1",
+          "date": "2026-12-21",
+          "localizedDescription": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。 其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+          "size": 31561544,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。 其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
+      "bundleID": "com.example.kazumi",
+      "fullDate": "20261221144627",
+      "type": 1
+    },
+    {
+      "name": "Jellume",
+      "bundleIdentifier": "app.altriayu.jellume",
+      "developerName": "Altria",
+      "version": "1.30.2",
+      "versionDate": "2026-12-21",
+      "size": 21904553,
+      "minOSVersion": "15.0",
+      "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.2+158-gbb724577137e/Jellume-1.30.2-ios-unsigned.ipa",
+      "versions": [
+        {
+          "version": "1.30.2",
+          "date": "2026-12-21",
+          "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.2+158-gbb724577137e/Jellume-1.30.2-ios-unsigned.ipa",
+          "size": 21904553,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "bundleID": "app.altriayu.jellume",
+      "fullDate": "20261221144627",
+      "type": 1
+    },
+    {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "version": "3.9.2",
+      "versionDate": "2026-12-21",
+      "size": 8202814,
+      "minOSVersion": "15.0",
+      "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
+      "versions": [
+        {
+          "version": "3.9.2",
+          "date": "2026-12-21",
+          "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
+          "size": 8202814,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
+      "bundleID": "com.hghubx.app",
+      "fullDate": "20261221144627",
+      "type": 1
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "version": "3.1.1",
+      "versionDate": "2026-12-21",
+      "size": 24542189,
+      "minOSVersion": "26.0",
+      "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
+      "versions": [
+        {
+          "version": "3.1.1",
+          "date": "2026-12-21",
+          "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
+          "size": 24542189,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
+      "bundleID": "me.rrmm.douduo",
+      "fullDate": "20261221144627",
+      "type": 1
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "version": "4.6",
+      "versionDate": "2026-12-21",
+      "size": 12673417,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.6/Antunes-4.6.ipa",
+      "versions": [
+        {
+          "version": "4.6",
+          "date": "2026-12-21",
+          "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.6/Antunes-4.6.ipa",
+          "size": 12673417,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "bundleID": "com.antunes.app",
+      "fullDate": "20261221144627",
+      "type": 1
+    },
+    {
+      "name": "Endel",
+      "bundleIdentifier": "com.endel.endel",
+      "developerName": "AppTesters IPA Repo",
+      "version": "4.49.380",
+      "versionDate": "2026-12-21",
+      "size": 187324427,
+      "minOSVersion": "26.0",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Endel_4.49.380_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "4.49.380",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Endel_4.49.380_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 187324427,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
+      "bundleID": "com.endel.endel",
+      "fullDate": "20261221123137",
+      "type": 1
+    },
+    {
+      "name": "SCRL",
+      "bundleIdentifier": "com.dopedevelopment.Panels",
+      "developerName": "AppTesters IPA Repo",
+      "version": "9.70",
+      "versionDate": "2026-12-21",
+      "size": 116115463,
+      "minOSVersion": "16.0",
+      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/SCRL_9.70_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "versions": [
+        {
+          "version": "9.70",
+          "date": "2026-12-21",
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/SCRL_9.70_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+          "size": 116115463,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "Injected with Subscription Unlocked",
+      "tintColor": "000000",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
+      "bundleID": "com.dopedevelopment.Panels",
+      "fullDate": "20261221123137",
       "type": 1
     },
     {
@@ -2745,34 +2997,6 @@
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Sing.png",
       "bundleID": "com.joytunes.Sing",
       "fullDate": "20261221080128",
-      "type": 1
-    },
-    {
-      "name": "MyDouyin",
-      "bundleIdentifier": "dev.margbug.mydouyin.ios",
-      "developerName": "margbug01",
-      "version": "0.4.8",
-      "versionDate": "2026-12-21",
-      "size": 19708526,
-      "minOSVersion": "17.0",
-      "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.8/mydouyin-ios-0.4.8-unsigned.ipa",
-      "versions": [
-        {
-          "version": "0.4.8",
-          "date": "2026-12-21",
-          "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.8/mydouyin-ios-0.4.8-unsigned.ipa",
-          "size": 19708526,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "subtitle": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
-      "bundleID": "dev.margbug.mydouyin.ios",
-      "fullDate": "20261221074627",
       "type": 1
     },
     {
@@ -3896,34 +4120,6 @@
       "type": 1
     },
     {
-      "name": "Antunes",
-      "bundleIdentifier": "com.antunes.app",
-      "developerName": "Anyu1014",
-      "version": "4.5",
-      "versionDate": "2026-12-20",
-      "size": 12599017,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.5/Antunes-4.5.ipa",
-      "versions": [
-        {
-          "version": "4.5",
-          "date": "2026-12-20",
-          "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
-          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.5/Antunes-4.5.ipa",
-          "size": 12599017,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-      "bundleID": "com.antunes.app",
-      "fullDate": "20261220170312",
-      "type": 1
-    },
-    {
       "name": "iScreen",
       "bundleIdentifier": "com.zerone.hidesktop",
       "developerName": "AppTesters IPA Repo",
@@ -3976,34 +4172,6 @@
       "tintColor": "000000",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
       "bundleID": "com.lollipopkit.toolbox",
-      "fullDate": "20261220115630",
-      "type": 1
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "version": "3.1.0",
-      "versionDate": "2026-12-20",
-      "size": 24535315,
-      "minOSVersion": "26.0",
-      "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
-      "versions": [
-        {
-          "version": "3.1.0",
-          "date": "2026-12-20",
-          "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
-          "size": 24535315,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
-      "bundleID": "me.rrmm.douduo",
       "fullDate": "20261220115630",
       "type": 1
     },
@@ -5012,34 +5180,6 @@
       "tintColor": "000000",
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
       "bundleID": "opensource.pikapika",
-      "fullDate": "20261219165147",
-      "type": 1
-    },
-    {
-      "name": "Jellume",
-      "bundleIdentifier": "app.altriayu.jellume",
-      "developerName": "Altria",
-      "version": "1.30.1",
-      "versionDate": "2026-12-19",
-      "size": 21904389,
-      "minOSVersion": "15.0",
-      "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
-      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.1+157-gcb0ba2691577/Jellume-1.30.1-ios-unsigned.ipa",
-      "versions": [
-        {
-          "version": "1.30.1",
-          "date": "2026-12-19",
-          "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.1+157-gcb0ba2691577/Jellume-1.30.1-ios-unsigned.ipa",
-          "size": 21904389,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
-      "bundleID": "app.altriayu.jellume",
       "fullDate": "20261219165147",
       "type": 1
     },
@@ -7035,21 +7175,21 @@
       "name": "LiveContainer + SideStore",
       "bundleIdentifier": "com.kdt.l!vecontainer",
       "developerName": "LiveContainer",
-      "version": "nightly",
+      "version": "3.8.16",
       "versionDate": "2026-10-20",
       "size": 22029601,
-      "minOSVersion": "14.0",
+      "minOSVersion": "15.0",
       "localizedDescription": "LiveContainer\nAn app launcher that runs iOS apps without actually installing them! \n\n\n\nCrowdin Project: [![Crowdin](https://badges.crowdin.net/livecontainer/localized.svg)](https://crowdin.com/project/livecontainer)  |   Documentation:[livecontainer.github.io](https://livecontainer.github.io/docs/intro)\n\n# LiveContainer\n\n- LiveContainer is an app launcher (not emulator or hypervisor) that allows you to run iOS apps inside it.\n- Allows you to install unlimited apps (3 app/10 app id free developer account limit does not apply here) with only one app & app id. You can also have multiple versions of an app installed with multiple data containers.\n- (Below iOS 26) When JIT is available, codesign is entirely bypassed, no need to sign your apps before installing. Otherwise, your app will be signed with the same certificate used by LiveContainer.\n\n> [!CAUTION]\n> **Important Notice Regarding Third-Party Builds of LiveContainer**\n>\n> We have recently noticed the appearance of certain closed-source third-party builds of LiveContainer. Please be aware that all your apps are installed within LiveContainer, which means these third-party builds **have full access to your data, including sensitive information such as keychain items and login credentials**. \n> \n> Furthermore, please note that we do not provide any support for issues of these third-party builds.\n\n\n# Installation\n**LiveContainer comes with a standalone version and a version with built-in SideStore. [Please read the install guide here](https://livecontainer.github.io/docs/installation)**\n\nIf you encounter any issue please [read our FAQ here](https://livecontainer.github.io/docs/faq)\n\n### Standalone \n\n\n\nStable\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNightly\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n### LiveContainer+SideStore\n|Stable|Nightly|\n|:-:|:-:|\n|||\n\n\n## Requirements\n\n- iOS/iPadOS 15+\n   + Multitasking requires iOS/iPadOS 16.0+\n- AltStore 2.0+ / SideStore 0.6.0+\n\n\n# Features & Guides\n\n### Installing Apps\n- Open LiveContainer, tap the plus icon in the upper right hand corner and select IPA files to install.\n- Choose the app you want to open in the next launch.\n- You can long-press the app to manage it.\n\n### [Add Apps to Home Screen](https://livecontainer.github.io/docs/guides/add-to-home-screen)\n\n### [Multiple LiveContainers](https://livecontainer.github.io/docs/guides/multiple-livecontainers)\nUsing multiple LiveContainers allows you to run multiples different apps simultaneously, with *almost* seamless data transfer between the LiveContainers.\n\n### [Multitasking](https://livecontainer.github.io/docs/guides/multitask)\nYou can now launch multiple apps simultaneously in in-app virtual windows. These windows can be resized, scaled, and even displayed using the native Picture-in-Picture (PiP) feature. On iPads, apps can run in native window mode, displaying each app in a separate system window. And if you wish, you can choose to run apps in multitasking mode by default in settings.\n\nTo use multitasking, hold its banner and tap **\"Multitask\"**. You can also make Multitask the default launch mode in settings.\n\n>[!Note]\n>1. To use multitasking, ensure you select **\"Keep App Extensions\"** when installing via SideStore/AltStore.  \n>2. If you want to enable JIT for multitasked apps, you’ll need a JIT enabler that supports attaching by PID. (StikDebug)\n\n### [JIT Support](https://livecontainer.github.io/docs/guides/jit-support)\n### [Installing external tweaks](https://livecontainer.github.io/docs/guides/tweaks)\n### [Multiple Containers/External Containers](https://livecontainer.github.io/docs/guides/containers-and-external-data)\n### [Hiding Apps](https://livecontainer.github.io/docs/guides/lock-app)\n\n### Fix File Picker & Local Notification\nSome apps may experience issues with their file pickers or not be able to apply for notification permission in LiveContainer. To resolve this, enable \"Fix File Picker\" & \"Fix Local Notifications\" accordingly in the app-specific settings.\n\n### \"Open In App\" Support\n- You can simply share a URL or a file to app simply by using iOS's native share sheet. In share sheet, select LiveContainer, and LiveContainer will ask you which app you'd like to open that URL/file in.\n- What's more, you also can tap the link icon in the top-right corner of the \"Apps\" tab and input the URL. LiveContainer will detect the appropriate app and ask if you want to launch it.\n\n## Compatibility\nUnfortunately, not all apps work in LiveContainer, so we have a [compatibility list](https://github.com/LiveContainer/LiveContainer/labels/compatibility) to tell if there is apps that have issues. If they aren't on this list, then it's likely going run. However, if it doesn't work, please make an [issue](https://github.com/LiveContainer/LiveContainer/issues/new/choose) about it.\n\n## Building\nOpen Xcode, edit `DEVELOPMENT_TEAM[config=Debug]` in `xcconfigs/Global.xcconfig` to your team id and compile.\n\n## Project structure\n### Main executable\n- Core of LiveContainer\n- Contains the logic of setting up guest environment and loading guest app.\n- If no app is selected, it loads LiveContainerSwiftUI.\n\n### LiveContainerSwiftUI\n- SwiftUI rewrite of LiveContainerUI (by @hugeBlack)\n- Language file `Localizable.xcstrings` is in here for multilingual support. To help us translate LiveContainer, please visit [our crowdin project](https://crowdin.com/project/livecontainer)\n\n### MultitaskSupport\n- Contains the implementation of multitasking feature.\n- Based on [FrontBoardAppLauncher](https://github.com/khanhduytran0/FrontBoardAppLauncher)\n\n### SideStore\n- Supporting code for SideStore's app refreshing integration\n\n### TweakLoader\n- A simple tweak injector, which loads CydiaSubstrate and loads tweaks.\n- Injected to every app you install in LiveContainer.\n\n### codesign\n- Uses Apple's Security.framework to sign apps and tweaks on-device.\n\n## How does it work?\n\n### Patching guest executable\n- Patch `__PAGEZERO` segment:\n  + Change `vmaddr` to `0xFFFFC000` (`0x100000000 - 0x4000`)\n  + Change `vmsize` to `0x4000`\n- Change `MH_EXECUTE` to `MH_DYLIB`.\n- Inject a load command to load `TweakLoader.dylib`\n\n### Patching `@executable_path`\n- Hook `dyld4::APIs::_NSGetExecutablePath`\n- Call `_NSGetExecutablePath`\n- Replace `config.process.mainExecutablePath`\n  - Calculate address of `config.process.mainExecutablePath` using `dyld4::APIs` instance (passed as first parameter)\n  - Use `builtin_vm_protect` or TPRO unlock to make it writable\n  - Replace the address with one we have control of\n- Put the original `dyld4::APIs::_NSGetExecutablePath` back\n\n> Old Method\n>- Call `_NSGetExecutablePath` with an invalid buffer pointer input -> SIGSEGV\n>- Do some [magic stuff](https://github.com/khanhduytran0/LiveContainer/blob/5ef1e6a/main.m#L74-L115) to overwrite the contents of executable_path.\n\n### Patching `NSBundle.mainBundle`\n- This property is overwritten with the guest app's bundle.\n\n### Bypassing Library Validation\n- JIT is optional to bypass codesigning. In JIT-less mode, all executables are signed so this does not apply.\n- Derived from [Restoring Dyld Memory Loading](https://blog.xpnsec.com/restoring-dyld-memory-loading)\n\n### dlopening the executable\n- Call `dlopen` with the guest app's executable\n- TweakLoader loads all tweaks in the selected folder\n- Find the entry point\n- Jump to the entry point\n- The guest app's entry point calls `UIApplicationMain` and start up like any other iOS apps.\n\n### Multi-Account support & Keychain Semi-Separation\n[128 keychain access groups](./entitlements.xml) are created and LiveContainer allocates them randomly to each container of the same app. So you can create 128 container with different keychain access groups.\n\n## Limitations\n- Entitlements from the guest app are not applied to the host app. This isn't a big deal since sideloaded apps requires only basic entitlements.\n- App Permissions are globally applied.\n- Guest app containers are not sandboxed. This means one guest app can access other guest apps' data.\n- App extensions aren't supported. they cannot be registered because: LiveContainer is sandboxed, SpringBoard doesn't know what apps are installed in LiveContainer, and they take up App ID.\n- Multitasking can be achieved by using multiple LiveContainer and the multitasking feature. However, while we were able to fix physical keyboard input issue on iPadOS (https://github.com/LiveContainer/LiveContainer/issues/524), iPhone Mirroring uses different checks which still broke it (https://github.com/LiveContainer/LiveContainer/issues/793).\n- Remote push notification will not work\n- Querying custom URL schemes might not work(?)\n\n## TODO\n- Use ChOma instead of custom MachO parser\n\n## License\n[GNU Affero General Public License v3.0](https://github.com/LiveContainer/LiveContainer/blob/main/LICENSE)\n\n## Credits\n- [xpn's blogpost: Restoring Dyld Memory Loading](https://blog.xpnsec.com/restoring-dyld-memory-loading)\n- [LinusHenze's CFastFind](https://github.com/pinauten/PatchfinderUtils/blob/master/Sources/CFastFind/CFastFind.c): [MIT license](https://github.com/pinauten/PatchfinderUtils/blob/master/LICENSE)\n- [litehook](https://github.com/opa334/litehook): [MIT license](https://github.com/opa334/litehook/blob/main/LICENSE)\n- @haxi0 & @m1337v for icon\n- @Vishram1123 for the initial shortcut implementation.\n- @hugeBlack for SwiftUI contribution\n- @Staubgeborener for automatic AltStore/SideStore source updater\n- @fkunn1326 for improved app hiding\n- @slds1 for dynamic color feature\n- @Vishram1123 for iOS 26+ JIT Script Support\n- @StephenDev0 for AltStore source support\n- @SideStore for P12 pasring code\n- @claration for original Security.framework signer implementation\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.kdt.l%21vecontainer.png",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
       "versions": [
         {
-          "version": "nightly",
+          "version": "3.8.16",
           "date": "2026-10-20",
           "localizedDescription": "LiveContainer An app launcher that runs iOS apps without actually installing them! Crowdin Project…",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
           "size": 22029601,
-          "minOSVersion": "14.0"
+          "minOSVersion": "15.0"
         }
       ],
       "subtitle": "LiveContainer An app launcher that runs iOS apps without actually installing them! Crowdin Project…",
@@ -9660,34 +9800,6 @@
       "tintColor": "000000",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.procolor.png",
       "bundleID": "com.mwm.procolor",
-      "fullDate": "20261216000000",
-      "type": 1
-    },
-    {
-      "name": "SCRL",
-      "bundleIdentifier": "com.dopedevelopment.Panels",
-      "developerName": "AppTesters IPA Repo",
-      "version": "9.69",
-      "versionDate": "2026-12-16",
-      "size": 114694003,
-      "minOSVersion": "16.0",
-      "localizedDescription": "@blatants | SCRL: Photo Collage Maker\n\n• Bundle ID: com.dopedevelopment.Panels\n• Updated to: 9.69\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/SCRL_9.69_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "9.69",
-          "date": "2026-12-16",
-          "localizedDescription": "@blatants | SCRL: Photo Collage Maker • Bundle ID: com.dopedevelopment.Panels • Updated to: 9.69 • Minimum iOS: 16.0 • Patched • Modifier…",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/SCRL_9.69_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 114694003,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Subscription unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
-      "bundleID": "com.dopedevelopment.Panels",
       "fullDate": "20261216000000",
       "type": 1
     },
@@ -12912,34 +13024,6 @@
       "type": 1
     },
     {
-      "name": "Kazumi",
-      "bundleIdentifier": "com.example.kazumi",
-      "developerName": "Predidit",
-      "version": "2.5.0",
-      "versionDate": "2026-12-13",
-      "size": 30666036,
-      "minOSVersion": "15.0",
-      "localizedDescription": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。\n\n其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
-      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-13",
-          "localizedDescription": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。 其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-          "size": 30666036,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "使用 Flutter 开发的基于自定义规则的番剧采集与在线观看程序。使用最多五行基于 Xpath 语法的选择器构建自己的规则，支持规则导入与规则分享，支持基于 Anime4K 的实时超分辨率。 其他特性：番剧目录与搜索、分集播放、番剧弹幕、追番列表、历史记录、倍速播放、多视频源支持、配色方案等。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi/icon.webp",
-      "bundleID": "com.example.kazumi",
-      "fullDate": "20261213000000",
-      "type": 1
-    },
-    {
       "name": "Shapr3D",
       "bundleIdentifier": "com.shapr3d.shapr",
       "developerName": "AppTesters IPA Repo",
@@ -13864,34 +13948,6 @@
       "type": 1
     },
     {
-      "name": "Endel",
-      "bundleIdentifier": "com.endel.endel",
-      "developerName": "AppTesters IPA Repo",
-      "version": "4.49.366",
-      "versionDate": "2026-12-12",
-      "size": 186785932,
-      "minOSVersion": "26.0",
-      "localizedDescription": "Injected with Subscription Unlocked\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Endel_4.49.366_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "4.49.366",
-          "date": "2026-12-12",
-          "localizedDescription": "Injected with Subscription Unlocked",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Endel_4.49.366_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-          "size": 186785932,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "subtitle": "Injected with Subscription Unlocked",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
-      "bundleID": "com.endel.endel",
-      "fullDate": "20261212000000",
-      "type": 1
-    },
-    {
       "name": "Uplens",
       "bundleIdentifier": "app.uplens",
       "developerName": "AppTesters IPA Repo",
@@ -14169,34 +14225,6 @@
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/17320.png",
       "bundleID": "co.theplanty.plant.identification.care",
       "fullDate": "20261211123854",
-      "type": 1
-    },
-    {
-      "name": "HGhubX",
-      "bundleIdentifier": "com.hghubx.app",
-      "developerName": "zxsos",
-      "version": "3.8.2",
-      "versionDate": "2026-12-11",
-      "size": 8061957,
-      "minOSVersion": "15.0",
-      "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
-      "versions": [
-        {
-          "version": "3.8.2",
-          "date": "2026-12-11",
-          "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
-          "size": 8061957,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "subtitle": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
-      "bundleID": "com.hghubx.app",
-      "fullDate": "20261211000000",
       "type": 1
     },
     {
@@ -17532,6 +17560,34 @@
       "type": 1
     },
     {
+      "name": "iTorrent",
+      "bundleIdentifier": "ru.nonamedude.iTorrent",
+      "developerName": "XITRIX",
+      "version": "2.3.0",
+      "versionDate": "2026-12-01",
+      "size": 25073464,
+      "minOSVersion": "16.0",
+      "localizedDescription": "iTorrent - a torrent client for iOS with Files app support.\n\nWhat this app can do:\n\n• Download in the background\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app (iOS 11+)\n• File sharing directly from app\n• Download torrent by link\n• Download torrent by magnet\n• Send notification on torrent downloaded\n• WebDAV Server\n• Select files to download or not\n• Change UI to dark theme\n• RSS Feed\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://user-images.githubusercontent.com/9553519/80646366-3d271680-8a75-11ea-8b60-9c5edd4ffd60.png",
+      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-01",
+          "localizedDescription": "iTorrent - a torrent client for iOS with Files app support. What this app can do: • Download in the background • Sequential download (use VLC to…",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "size": 25073464,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "subtitle": "iTorrent - a torrent client for iOS with Files app support. What this app can do: • Download in the background • Sequential download (use VLC to…",
+      "tintColor": "000000",
+      "icon": "https://user-images.githubusercontent.com/9553519/80646366-3d271680-8a75-11ea-8b60-9c5edd4ffd60.png",
+      "bundleID": "ru.nonamedude.iTorrent",
+      "fullDate": "20261201000000",
+      "type": 1
+    },
+    {
       "name": "Unblink",
       "bundleIdentifier": "com.idevtal.Wallpapers",
       "developerName": "AppTesters IPA Repo",
@@ -20755,21 +20811,21 @@
       "name": "UTM",
       "bundleIdentifier": "com.utmapp.UTM",
       "developerName": "osy",
-      "version": "5.0.9-2",
+      "version": "5.0.9",
       "versionDate": "2026-11-18",
       "size": 150730029,
-      "minOSVersion": "14.0",
+      "minOSVersion": "15.0",
       "localizedDescription": "UTM is a full featured virtual machine host for iOS. In short, it allows you to run Windows, Android, and more on your iPhone and iPad.\n\nThis version requires using AltJIT. Install UTM SE for slower emulation without JIT.\n\nMore information at https://getutm.app/\n\nFeatures:\n\n• Emulate any Processor\n30+ processors supported by qemu including x86_64, ARM64, and RISC-V\n• Run any Operating System\nWindows, Linux, and more natively and securely on iOS within an App\n• Fast Emulation\nPara-virtualization with SPICE and JIT compilation with TCG\n• High Compatibility\niOS 14+ supported. Works on iPhone and iPad. No jailbreak needed\n• Free and Open Source\nUTM and its dependencies are all free and open source\n• Easy to Use\nConfigure and customize your VM in a native UI\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/icon.webp",
       "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
       "versions": [
         {
-          "version": "5.0.9-2",
+          "version": "5.0.9",
           "date": "2026-11-18",
           "localizedDescription": "UTM is a full featured virtual machine host for iOS. In short, it allows you to run Windows, Android, and more on your iPhone and iPad. This version…",
           "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
           "size": 150730029,
-          "minOSVersion": "14.0"
+          "minOSVersion": "15.0"
         }
       ],
       "subtitle": "UTM is a full featured virtual machine host for iOS. In short, it allows you to run Windows, Android, and more on your iPhone and iPad. This version…",
@@ -41748,34 +41804,6 @@
       "tintColor": "000000",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.mmap.mobile.png",
       "bundleID": "app.mmap.mobile",
-      "fullDate": "20260510001553",
-      "type": 1
-    },
-    {
-      "name": "Darkroom",
-      "bundleIdentifier": "co.bergen.Darkroom",
-      "developerName": "AppTesters IPA Repo",
-      "version": "7.1.7",
-      "versionDate": "2026-05-10",
-      "size": 318270602,
-      "minOSVersion": "18.4",
-      "localizedDescription": "Injected with Pro\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.bergen.Darkroom.png",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-05-2026/Darkroom_7.1.7_Pro_@thisismanpreets_apptesters.org.ipa",
-      "versions": [
-        {
-          "version": "7.1.7",
-          "date": "2026-05-10",
-          "localizedDescription": "Injected with Pro",
-          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-05-2026/Darkroom_7.1.7_Pro_@thisismanpreets_apptesters.org.ipa",
-          "size": 318270602,
-          "minOSVersion": "18.4"
-        }
-      ],
-      "subtitle": "Injected with Pro",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.bergen.Darkroom.png",
-      "bundleID": "co.bergen.Darkroom",
       "fullDate": "20260510001553",
       "type": 1
     },
@@ -78177,34 +78205,6 @@
       "icon": "https://github.com/WhySooooFurious/Ultimate-Sideloading-Guide/blob/main/raw-files/App%20Icons/Browser.png?raw=true",
       "bundleID": "com.timi2506.Browser",
       "fullDate": "20241210000000",
-      "type": 1
-    },
-    {
-      "name": "iTorrent",
-      "bundleIdentifier": "ru.nonamedude.iTorrent",
-      "developerName": "XITRIX",
-      "version": "2.0.13",
-      "versionDate": "2024-11-28",
-      "size": 7025619,
-      "minOSVersion": "16.0",
-      "localizedDescription": "Probably the best Torrent client for iOS 9.3 and up.\nLast updated: 07-30-2024\nStatus: ✅ 👍 ⭐\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/ru.nonamedude.iTorrent.png",
-      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/11-28-2024/iTorrent-2.0.13-2.ipa",
-      "versions": [
-        {
-          "version": "2.0.13",
-          "date": "2024-11-28",
-          "localizedDescription": "Probably the best Torrent client for iOS 9.3 and up. Last updated: 07-30-2024 Status: ✅ 👍 ⭐",
-          "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/11-28-2024/iTorrent-2.0.13-2.ipa",
-          "size": 7025619,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "subtitle": "Probably the best Torrent client for iOS 9.3 and up. Last updated: 07-30-2024 Status: ✅ 👍 ⭐",
-      "tintColor": "000000",
-      "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/ru.nonamedude.iTorrent.png",
-      "bundleID": "ru.nonamedude.iTorrent",
-      "fullDate": "20241128000000",
       "type": 1
     },
     {
