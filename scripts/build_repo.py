@@ -25,7 +25,7 @@ def fetch_json(url):
         url,
         headers={
             "Accept": "application/json",
-            "User-Agent": "JustARandom-Repo source aggregator",
+            "User-Agent": "Ultimate iOS Repo source aggregator",
         },
     )
     with urlopen(request, timeout=TIMEOUT_SECONDS) as response:
@@ -113,10 +113,10 @@ def main():
     write_json(
         ROOT / "ultimate.json",
         {
-            "name": "JustARandom-Repo Ultimate",
+            "name": "Ultimate iOS Repo",
             "identifier": "com.therealblackout.justarandomrepo.ultimate",
-            "subtitle": "A combined app source",
-            "description": "Apps are merged from the sources listed in sources.txt.",
+            "subtitle": "Combined app catalog for Ksign and Feather",
+            "description": "Merged app listings. Download link and signing availability are not verified.",
             "apps": apps,
         },
     )
@@ -142,8 +142,9 @@ def main():
             summary.write(
                 f"## Ultimate repo fetch\n\n"
                 f"- Sources: {successful}/{len(statuses)} fetched successfully\n"
-                f"- Unique apps: {len(apps)}\n"
+                f"- Unique app listings: {len(apps)}\n"
                 f"- Duplicate apps skipped: {duplicate_count}\n"
+                f"- Download URLs and signing availability are not verified.\n"
             )
             if failures:
                 summary.write("\n### Failed sources\n\n")
@@ -152,7 +153,7 @@ def main():
 
     print(
         f"Fetched {successful}/{len(statuses)} sources; "
-        f"merged {len(apps)} unique apps; skipped {duplicate_count} duplicates."
+        f"merged {len(apps)} unique app listings; skipped {duplicate_count} duplicates."
     )
     if failed:
         print(

@@ -34,6 +34,11 @@ listed in [`sources.txt`](sources.txt). Apps are deduplicated by
 first listed source is kept. [`app-sources.json`](app-sources.json) shows each
 app's primary source and other locations where it was found.
 
+The app count is the number of catalog entries, not a guarantee that every IPA
+can currently be downloaded or installed. This repo does not test each IPA URL,
+check device/iOS compatibility, or verify signing status. Availability depends
+on the original host and app; some links may be stale or restricted.
+
 The GitHub Action updates the repo weekly and can also be run manually. Apps
 from successfully fetched sources are included even if some other sources are
 unavailable or invalid. Fetch results are recorded in
