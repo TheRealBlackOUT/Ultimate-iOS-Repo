@@ -1,19 +1,43 @@
-# JustARandom-Repo
+# Ultimate iOS Repo
 
-An all-in-one AltStore-compatible app source.
+Eine zusammengeführte AltStore-kompatible App-Quelle für Ksign und Feather.
 
-The generated source is [`ultimate.json`](ultimate.json). It merges app entries
-from the HTTPS endpoints in [`sources.txt`](sources.txt), keeping the first
-entry for each `bundleIdentifier`. [`app-sources.json`](app-sources.json) maps
-each included app to its winning source and lists duplicate sources.
+## Repo hinzufügen
 
-The **Update ultimate repo** workflow runs weekly or on demand. It publishes
-the apps from sources that return valid JSON, even if some sources fail.
-`source-status.json` lists every result and sets `complete` to `false` when any
-source fails; partial results are also attached to the run as an artifact.
-Sources that return valid JSON without an `apps` array are fetched and
-reported, but do not contribute apps to the merged source.
+Kopiere diese URL und füge sie in der App als **Source/Quelle** hinzu:
 
-The original URL list contained `https://alt.crystall1ne.devhttps://unlock.ipsv.eu.org/repo.json`
-without a separator. It is represented as two separate entries in `sources.txt`;
-the workflow will report if either endpoint is not a JSON source.
+```text
+https://raw.githubusercontent.com/TheRealBlackOUT/Ultimate-iOS-Repo/main/ultimate.json
+```
+
+### Ksign
+
+1. Öffne Ksign und gehe zum Bereich **Sources** bzw. **Quellen**.
+2. Tippe auf **+** oder **Add Source**.
+3. Füge die URL oben ein und bestätige das Hinzufügen.
+4. Öffne die Quelle, um die enthaltenen Apps anzusehen und eine App auszuwählen.
+
+### Feather
+
+1. Öffne Feather und gehe zu **Sources** bzw. **Quellen**.
+2. Tippe auf **+** und wähle **Add Source**.
+3. Füge die URL oben ein und bestätige.
+4. Öffne die hinzugefügte Quelle, um Apps daraus zu installieren.
+
+Die Beschriftungen können je nach App-Version leicht abweichen. Die Repo-URL ist dieselbe für beide Apps.
+
+## Über die Quelle
+
+Die Datei [`ultimate.json`](ultimate.json) kombiniert App-Einträge aus den in
+[`sources.txt`](sources.txt) aufgelisteten HTTPS-Quellen. Apps werden anhand
+ ihrer `bundleIdentifier` dedupliziert; bei mehreren Treffern bleibt der
+Eintrag aus der zuerst aufgeführten Quelle erhalten. [`app-sources.json`](app-sources.json)
+zeigt die Hauptquelle und weitere Fundstellen jeder App.
+
+Die GitHub Action aktualisiert die Repo wöchentlich und kann auch manuell
+ gestartet werden. Erfolgreich abgerufene Quellen werden auch dann eingebaut,
+wenn andere Quellen nicht erreichbar oder fehlerhaft sind. Der Abrufstatus
+steht in [`source-status.json`](source-status.json); `complete: false`
+bedeutet, dass mindestens eine Quelle beim letzten Lauf fehlgeschlagen ist.
+Quellen ohne ein AltStore-kompatibles `apps`-Array werden zwar erfasst,
+liefern aber keine App-Einträge für die zusammengeführte Repo.
