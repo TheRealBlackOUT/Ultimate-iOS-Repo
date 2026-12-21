@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch listed app sources and build a deduplicated AltStore-compatible repo."""
+"""Fetch listed app sources and build a combined AltStore-compatible repo."""
 
 import json
 import os
@@ -65,7 +65,6 @@ def main():
     ]
     apps = []
     app_sources = {}
-    seen = {}
     duplicate_count = 0
     statuses = []
 
@@ -90,19 +89,16 @@ def main():
                     continue
                 status["apps_found"] += 1
                 bundle_id = app.get("bundleIdentifier")
-                if not isinstance(bundle_id, str) or not bundle_id:
-                    continue
-                if bundle_id in seen:
-                    duplicate_count += 1
-                    app_sources[bundle_id]["alsoFoundAt"].append(url)
-                    continue
-
-                seen[bundle_id] = url
+                if isinstance(bundle_id, str) and bundle_id:
+                    if bundle_id in app_sources:
+                        duplicate_count += 1
+                        app_sources[bundle_id]["alsoFoundAt"].append(url)
+                    else:
+                        app_sources[bundle_id] = {
+                            "primarySource": url,
+                            "alsoFoundAt": [],
+                        }
                 apps.append(app)
-                app_sources[bundle_id] = {
-                    "primarySource": url,
-                    "alsoFoundAt": [],
-                }
                 status["apps_added"] += 1
         else:
             status["error"] = error
@@ -128,8 +124,9 @@ def main():
             "totalSources": len(statuses),
             "successfulSources": successful,
             "failedSources": failed,
-            "uniqueApps": len(apps),
-            "duplicateAppsSkipped": duplicate_count,
+            "uniqueApps": len(app_sources),
+            "appEntries": len(apps),
+            "duplicateAppsKept": duplicate_count,
             "sources": statuses,
         },
     )
@@ -142,8 +139,8 @@ def main():
             summary.write(
                 f"## Ultimate repo fetch\n\n"
                 f"- Sources: {successful}/{len(statuses)} fetched successfully\n"
-                f"- Unique app listings: {len(apps)}\n"
-                f"- Duplicate apps skipped: {duplicate_count}\n"
+                f"- App entries: {len(apps)}\n"
+                f"- Duplicate app entries retained: {duplicate_count}\n"
                 f"- Download URLs and signing availability are not verified.\n"
             )
             if failures:
@@ -153,7 +150,7 @@ def main():
 
     print(
         f"Fetched {successful}/{len(statuses)} sources; "
-        f"merged {len(apps)} unique app listings; skipped {duplicate_count} duplicates."
+        f"kept {len(apps)} app entries including {duplicate_count} duplicate IDs."
     )
     if failed:
         print(

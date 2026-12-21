@@ -29,10 +29,12 @@ Labels may vary slightly between app versions. Use the same repo URL in both app
 ## About this source
 
 [`ultimate.json`](ultimate.json) combines app entries from the HTTPS sources
-listed in [`sources.txt`](sources.txt). Apps are deduplicated by
-`bundleIdentifier`; when an app appears in multiple sources, the entry from the
-first listed source is kept. [`app-sources.json`](app-sources.json) shows each
-app's primary source and other locations where it was found.
+listed in [`sources.txt`](sources.txt). Every app entry from a successfully
+fetched source is retained, including entries with duplicate
+`bundleIdentifier` values. That preserves the source listings, but duplicate
+apps may appear in Ksign or Feather. [`app-sources.json`](app-sources.json)
+shows each bundle identifier's primary source and other locations where it was
+found.
 
 The app count is the number of catalog entries, not a guarantee that every IPA
 can currently be downloaded or installed. This repo does not test each IPA URL,
