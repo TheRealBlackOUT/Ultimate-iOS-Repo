@@ -8,10 +8,11 @@ entry for each `bundleIdentifier`. [`app-sources.json`](app-sources.json) maps
 each included app to its winning source and lists duplicate sources.
 
 The **Update ultimate repo** workflow runs weekly or on demand. It publishes
-the generated files only when every source returns valid JSON; failures and
-partial results are reported in `source-status.json` and attached to the run as
-an artifact. Sources that return valid JSON without an `apps` array are fetched
-and reported, but do not contribute apps to the merged source.
+the apps from sources that return valid JSON, even if some sources fail.
+`source-status.json` lists every result and sets `complete` to `false` when any
+source fails; partial results are also attached to the run as an artifact.
+Sources that return valid JSON without an `apps` array are fetched and
+reported, but do not contribute apps to the merged source.
 
 The original URL list contained `https://alt.crystall1ne.devhttps://unlock.ipsv.eu.org/repo.json`
 without a separator. It is represented as two separate entries in `sources.txt`;

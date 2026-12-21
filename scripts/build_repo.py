@@ -155,8 +155,10 @@ def main():
         f"merged {len(apps)} unique apps; skipped {duplicate_count} duplicates."
     )
     if failed:
-        print(f"{failed} source(s) failed; see source-status.json.", file=sys.stderr)
-        return 1
+        print(
+            f"Warning: {failed} source(s) failed; see source-status.json.",
+            file=sys.stderr,
+        )
     if not apps:
         print("No app records were found in the fetched sources.", file=sys.stderr)
         return 1
