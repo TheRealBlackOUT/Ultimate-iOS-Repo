@@ -1,0 +1,488 @@
+{
+  "complete": false,
+  "totalSources": 74,
+  "successfulSources": 40,
+  "failedSources": 34,
+  "uniqueApps": 3233,
+  "duplicateAppsSkipped": 25173,
+  "sources": [
+    {
+      "url": "https://xitrix.github.io/iTorrent/AltStore.json",
+      "ok": true,
+      "apps_found": 1,
+      "apps_added": 1
+    },
+    {
+      "url": "https://community-apps.sidestore.io/sidecommunity.json",
+      "ok": true,
+      "apps_found": 23,
+      "apps_added": 22
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Nyasami/Ksign/refs/heads/main/repo.json",
+      "ok": true,
+      "apps_found": 1,
+      "apps_added": 1
+    },
+    {
+      "url": "https://alt.crystall1ne.dev/",
+      "ok": true,
+      "apps_found": 2,
+      "apps_added": 2
+    },
+    {
+      "url": "https://unlock.ipsv.eu.org/repo.json",
+      "ok": true,
+      "apps_found": 9,
+      "apps_added": 9
+    },
+    {
+      "url": "https://github.com/LiveContainer/LiveContainer/releases/download/1.0/apps.json",
+      "ok": true,
+      "apps_found": 1,
+      "apps_added": 1
+    },
+    {
+      "url": "https://fastsign.dev/repo.json",
+      "ok": true,
+      "apps_found": 16115,
+      "apps_added": 3165
+    },
+    {
+      "url": "https://repository.apptesters.org",
+      "ok": true,
+      "apps_found": 11012,
+      "apps_added": 1
+    },
+    {
+      "url": "https://alt.getutm.app",
+      "ok": true,
+      "apps_found": 2,
+      "apps_added": 0
+    },
+    {
+      "url": "https://ipa.cypwn.xyz/cypwn.json",
+      "ok": true,
+      "apps_found": 210,
+      "apps_added": 6
+    },
+    {
+      "url": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
+      "ok": true,
+      "apps_found": 623,
+      "apps_added": 0
+    },
+    {
+      "url": "https://randomblock1.com/altstore/apps.json",
+      "ok": true,
+      "apps_found": 8,
+      "apps_added": 0
+    },
+    {
+      "url": "https://provenance-emu.com/apps.json",
+      "ok": true,
+      "apps_found": 3,
+      "apps_added": 0
+    },
+    {
+      "url": "https://quarksources.github.io/dist/quantumsource.min.json",
+      "ok": true,
+      "apps_found": 38,
+      "apps_added": 7
+    },
+    {
+      "url": "https://connect.sidestore.io/apps.json",
+      "ok": true,
+      "apps_found": 8,
+      "apps_added": 0
+    },
+    {
+      "url": "https://esign.yyyue.xyz/app.json",
+      "ok": true,
+      "apps_found": 1,
+      "apps_added": 0
+    },
+    {
+      "url": "https://fastsign.dev/repo.lite.altstore.json",
+      "ok": true,
+      "apps_found": 99,
+      "apps_added": 1
+    },
+    {
+      "url": "https://altstore.oatmealdome.me",
+      "ok": true,
+      "apps_found": 2,
+      "apps_added": 0
+    },
+    {
+      "url": "https://flyinghead.github.io/flycast-builds/altstore.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://buildbot.libretro.com/repo/altstore/apps.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://theodyssey.dev/altstore/odysseysource.json",
+      "ok": true,
+      "apps_found": 2,
+      "apps_added": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/StreamerApp/Streamer/main/altstore.json",
+      "ok": true,
+      "apps_found": 2,
+      "apps_added": 0
+    },
+    {
+      "url": "https://spotc-repo.yodaluca.dev/AltStore%20Repo.json",
+      "ok": true,
+      "apps_found": 3,
+      "apps_added": 0
+    },
+    {
+      "url": "https://github.com/RipeStore/repos/raw/refs/heads/main/RipeStore.json",
+      "ok": true,
+      "apps_found": 9,
+      "apps_added": 8
+    },
+    {
+      "url": "https://scarlet.rinya.us/manifest.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps.json",
+      "ok": true,
+      "apps_found": 133,
+      "apps_added": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SideStore/trusted-sources/main/sources.json",
+      "ok": true,
+      "apps_found": 0,
+      "apps_added": 0
+    },
+    {
+      "url": "https://ish.app/altstore.json",
+      "ok": true,
+      "apps_found": 1,
+      "apps_added": 0
+    },
+    {
+      "url": "https://taurine.app/altstore/taurinestore.json",
+      "ok": true,
+      "apps_found": 1,
+      "apps_added": 0
+    },
+    {
+      "url": "https://wuxu1.github.io/wuxu-complete-plus.json",
+      "ok": true,
+      "apps_found": 37,
+      "apps_added": 3
+    },
+    {
+      "url": "https://pokemmo.com/altstore/",
+      "ok": true,
+      "apps_found": 1,
+      "apps_added": 0
+    },
+    {
+      "url": "https://tweakra1n.app/altstore.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://burritosoftware.github.io/altstore/channels/burritosource.json",
+      "ok": true,
+      "apps_found": 7,
+      "apps_added": 1
+    },
+    {
+      "url": "https://sidestore.io/community.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://appdb.to/altstore.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/arichorn/altstore-repo/main/apps.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/apps.json",
+      "ok": true,
+      "apps_found": 6,
+      "apps_added": 0
+    },
+    {
+      "url": "https://alts.lao.sb",
+      "ok": true,
+      "apps_found": 1,
+      "apps_added": 1
+    },
+    {
+      "url": "https://floridaman7588.me/altjb/altsource.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "url": "https://repo.starfiles.co/public?gbox",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://altstore.9ani.app",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 521: <none>"
+    },
+    {
+      "url": "https://driftywind.github.io/AltStore-Repository/apps.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/WuXu1/wuxu-complete/main/wuxu-complete.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://repos.yattee.stream/alt/apps.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://ios-repo.geode-sdk.org/altsource/main.json",
+      "ok": true,
+      "apps_found": 1,
+      "apps_added": 1
+    },
+    {
+      "url": "https://stikdebug.xyz/index.json",
+      "ok": true,
+      "apps_found": 1,
+      "apps_added": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json",
+      "ok": true,
+      "apps_found": 1,
+      "apps_added": 1
+    },
+    {
+      "url": "https://neoarz.github.io/Countdown-App/Countdown.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "JSONDecodeError: Illegal trailing comma before end of object: line 29 column 25 (char 1736)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Aidoku/Aidoku/altstore/apps.json",
+      "ok": true,
+      "apps_found": 1,
+      "apps_added": 0
+    },
+    {
+      "url": "https://paperback.moe/altstore/apps.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://therealfoxster.github.io/altsource/apps.json",
+      "ok": true,
+      "apps_found": 2,
+      "apps_added": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qnblackcat/uYouPlus/master/altstore.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lrdsnow/Lrdsnow-Repo/main/apps.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Blusht/Altstore-Source/main/apps.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/ytlite.json",
+      "ok": true,
+      "apps_found": 1,
+      "apps_added": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/youpro.json",
+      "ok": true,
+      "apps_found": 1,
+      "apps_added": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/ytmusic.json",
+      "ok": true,
+      "apps_found": 2,
+      "apps_added": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/arichorn/altstore-repo/main/apps_esign.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://eeveespotify.github.io/repo.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BanditTech/BanditRepo/main/apps.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qnblackcat/uYouPlus/master/uYouPlus.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://quarksources.github.io/quantumsource++.json",
+      "ok": true,
+      "apps_found": 35,
+      "apps_added": 2
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CyPwn/CyPwn-IPA-Library/main/apps.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_scarlet.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://altstore.oatmealdome.me/beta.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SideStore/Community-Source/main/sources.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MisterTF/iOS-IPAs/main/apps.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Driftwood/AltStore-Repo/main/repo.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lrdsnow/Lrdsnow-Repo/main/altstore.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Nyasami/Ksign/main/altstore.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/StreamerApp/Streamer/main/sidestore.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Blusht/Altstore-Source/main/esign.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FastSign/FastSign-Repo/main/apps.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/apps.json",
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    }
+  ]
+}
