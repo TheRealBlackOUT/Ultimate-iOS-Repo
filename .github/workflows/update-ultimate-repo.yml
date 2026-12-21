@@ -1,0 +1,41 @@
+name: Update ultimate repo
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Fetch and merge sources
+        id: build
+        run: python scripts/build_repo.py
+      - name: Preserve fetch results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ultimate-repo-fetch-results
+          path: |
+            ultimate.json
+            app-sources.json
+            source-status.json
+          if-no-files-found: warn
+      - name: Commit generated repository
+        if: steps.build.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ultimate.json app-sources.json source-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update ultimate app repository"
+            git push
+          fi
