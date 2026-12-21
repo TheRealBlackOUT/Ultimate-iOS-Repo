@@ -30,12 +30,12 @@ Die Beschriftungen können je nach App-Version leicht abweichen. Die Repo-URL is
 
 Die Datei [`ultimate.json`](ultimate.json) kombiniert App-Einträge aus den in
 [`sources.txt`](sources.txt) aufgelisteten HTTPS-Quellen. Apps werden anhand
- ihrer `bundleIdentifier` dedupliziert; bei mehreren Treffern bleibt der
+ihrer `bundleIdentifier` dedupliziert; bei mehreren Treffern bleibt der
 Eintrag aus der zuerst aufgeführten Quelle erhalten. [`app-sources.json`](app-sources.json)
 zeigt die Hauptquelle und weitere Fundstellen jeder App.
 
 Die GitHub Action aktualisiert die Repo wöchentlich und kann auch manuell
- gestartet werden. Erfolgreich abgerufene Quellen werden auch dann eingebaut,
+gestartet werden. Erfolgreich abgerufene Quellen werden auch dann eingebaut,
 wenn andere Quellen nicht erreichbar oder fehlerhaft sind. Der Abrufstatus
 steht in [`source-status.json`](source-status.json); `complete: false`
 bedeutet, dass mindestens eine Quelle beim letzten Lauf fehlgeschlagen ist.
