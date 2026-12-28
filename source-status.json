@@ -1,11 +1,11 @@
 {
   "complete": false,
   "totalSources": 197,
-  "successfulSources": 114,
-  "failedSources": 83,
-  "uniqueApps": 3515,
-  "appEntries": 44538,
-  "duplicateAppsKept": 41017,
+  "successfulSources": 105,
+  "failedSources": 92,
+  "uniqueApps": 3746,
+  "appEntries": 45084,
+  "duplicateAppsKept": 41332,
   "sources": [
     {
       "url": "https://xitrix.github.io/iTorrent/AltStore.json",
@@ -46,14 +46,14 @@
     {
       "url": "https://fastsign.dev/repo.json",
       "ok": true,
-      "apps_found": 16156,
-      "apps_added": 16156
+      "apps_found": 16609,
+      "apps_added": 16609
     },
     {
       "url": "https://repository.apptesters.org",
       "ok": true,
-      "apps_found": 11028,
-      "apps_added": 11028
+      "apps_found": 11101,
+      "apps_added": 11101
     },
     {
       "url": "https://alt.getutm.app",
@@ -69,9 +69,10 @@
     },
     {
       "url": "https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json",
-      "ok": true,
-      "apps_found": 623,
-      "apps_added": 623
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://randomblock1.com/altstore/apps.json",
@@ -82,8 +83,8 @@
     {
       "url": "https://provenance-emu.com/apps.json",
       "ok": true,
-      "apps_found": 3,
-      "apps_added": 3
+      "apps_found": 4,
+      "apps_added": 4
     },
     {
       "url": "https://quarksources.github.io/dist/quantumsource.min.json",
@@ -106,8 +107,8 @@
     {
       "url": "https://fastsign.dev/repo.lite.altstore.json",
       "ok": true,
-      "apps_found": 97,
-      "apps_added": 97
+      "apps_found": 105,
+      "apps_added": 105
     },
     {
       "url": "https://altstore.oatmealdome.me",
@@ -351,9 +352,10 @@
     },
     {
       "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/ytlite.json",
-      "ok": true,
-      "apps_found": 1,
-      "apps_added": 1
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/youpro.json",
@@ -363,9 +365,10 @@
     },
     {
       "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/ytmusic.json",
-      "ok": true,
-      "apps_found": 2,
-      "apps_added": 2
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://raw.githubusercontent.com/arichorn/altstore-repo/main/apps_esign.json",
@@ -455,14 +458,14 @@
       "ok": false,
       "apps_found": 0,
       "apps_added": 0,
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://raw.githubusercontent.com/StreamerApp/Streamer/main/sidestore.json",
       "ok": false,
       "apps_found": 0,
       "apps_added": 0,
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://raw.githubusercontent.com/Blusht/Altstore-Source/main/esign.json",
@@ -488,8 +491,8 @@
     {
       "url": "https://apps.nabzclan.vip/repos/altstore.php",
       "ok": true,
-      "apps_found": 320,
-      "apps_added": 320
+      "apps_found": 334,
+      "apps_added": 334
     },
     {
       "url": "https://raw.githubusercontent.com/M1noa/Sideload-Tools/main/merged-apps-original-links-no-pal.json",
@@ -503,7 +506,7 @@
       "ok": false,
       "apps_found": 0,
       "apps_added": 0,
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://aio.yippee.rip/repo.json",
@@ -542,26 +545,26 @@
     {
       "url": "https://appstore.sidelix.vip/repos/esign.json",
       "ok": true,
-      "apps_found": 320,
-      "apps_added": 320
+      "apps_found": 334,
+      "apps_added": 334
     },
     {
       "url": "https://appstore.sidelix.vip/repos/universal.json",
       "ok": true,
-      "apps_found": 320,
-      "apps_added": 320
+      "apps_found": 334,
+      "apps_added": 334
     },
     {
       "url": "https://appstore.sidelix.vip/repos/altstore.json",
       "ok": true,
-      "apps_found": 320,
-      "apps_added": 320
+      "apps_found": 334,
+      "apps_added": 334
     },
     {
       "url": "https://apps.nabzclan.vip/repos/universal.php",
       "ok": true,
-      "apps_found": 320,
-      "apps_added": 320
+      "apps_found": 334,
+      "apps_added": 334
     },
     {
       "url": "https://nabzclan.vip/repos/esign.php",
@@ -597,8 +600,8 @@
     {
       "url": "https://fastsign.dev/repo.lite.json",
       "ok": true,
-      "apps_found": 999,
-      "apps_added": 999
+      "apps_found": 993,
+      "apps_added": 993
     },
     {
       "url": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json",
@@ -676,9 +679,10 @@
     },
     {
       "url": "https://raw.githubusercontent.com/arichornlover/arichornlover.github.io/main/apps.json",
-      "ok": true,
-      "apps_found": 1,
-      "apps_added": 1
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://raw.githubusercontent.com/arichornlover/arichornlover.github.io/main/apps2.json",
@@ -714,9 +718,10 @@
     },
     {
       "url": "https://github.com/dvntm0/AltStore/raw/refs/heads/main/feather.json",
-      "ok": true,
-      "apps_found": 13,
-      "apps_added": 13
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://dvntm0.github.io/AltStore/raw/refs/heads/main/esign.json",
@@ -775,8 +780,8 @@
     {
       "url": "https://ipa.thuthuatjb.com/repo",
       "ok": true,
-      "apps_found": 10495,
-      "apps_added": 10495
+      "apps_found": 11108,
+      "apps_added": 11108
     },
     {
       "url": "https://raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json",
@@ -815,8 +820,8 @@
     {
       "url": "https://repo.owo.network/",
       "ok": true,
-      "apps_found": 182,
-      "apps_added": 182
+      "apps_found": 155,
+      "apps_added": 155
     },
     {
       "url": "https://repo.starfiles.co",
@@ -846,9 +851,10 @@
     },
     {
       "url": "https://github.com/chachillie/Flycast-iOS/raw/main/flycast-ios.json",
-      "ok": true,
-      "apps_found": 1,
-      "apps_added": 1
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://pokemmo.eu/altstore/",
@@ -877,8 +883,8 @@
     {
       "url": "https://repo.ballermc.com/repo.json",
       "ok": true,
-      "apps_found": 238,
-      "apps_added": 238
+      "apps_found": 249,
+      "apps_added": 249
     },
     {
       "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/ytkp.json",
@@ -971,9 +977,10 @@
     },
     {
       "url": "https://raw.githubusercontent.com/bunny-mod/BunnyTweak/refs/heads/main/app-repo.json",
-      "ok": true,
-      "apps_found": 2,
-      "apps_added": 2
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://enmity-mod.github.io/repo/altstore.json",
@@ -1041,9 +1048,10 @@
     },
     {
       "url": "https://raw.githubusercontent.com/RealBlackAstronaut/CelestialRepo/main/CelestialRepo.json",
-      "ok": true,
-      "apps_found": 6,
-      "apps_added": 6
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://raw.githubusercontent.com/Auties00/Artemis/refs/heads/main/source.json",
@@ -1077,16 +1085,17 @@
     },
     {
       "url": "https://raw.githubusercontent.com/cbruegg/altstore-source/refs/heads/main/source.json",
-      "ok": true,
-      "apps_found": 1,
-      "apps_added": 1
+      "ok": false,
+      "apps_found": 0,
+      "apps_added": 0,
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://raw.githubusercontent.com/ChuteSpyro/ChutSpyroAltSources/refs/heads/main/ChutSpyroAltSource",
       "ok": false,
       "apps_found": 0,
       "apps_added": 0,
-      "error": "JSONDecodeError: Illegal trailing comma before end of array: line 8 column 25 (char 358)"
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://raw.githubusercontent.com/matfantinel/iphanpy/refs/heads/main/altstore/source.json",
@@ -1106,7 +1115,7 @@
       "ok": false,
       "apps_found": 0,
       "apps_added": 0,
-      "error": "HTTPError: HTTP Error 404: Not Found"
+      "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "url": "https://raw.githubusercontent.com/AntonP29/AntonP29-Repo/refs/heads/main/repo.json",
